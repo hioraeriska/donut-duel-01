@@ -5,7 +5,8 @@ import { join } from "node:path";
 // Baker's math, checked: milk 450g + eggs ~100g + butter 80g give about
 // 54% hydration; yeast 11g is 1.1%, salt 18g is 1.8%, sugar 120g is 12%,
 // butter 80g is 8% — all in the workable range for an enriched dough.
-// Dough weighs about 1780g, so 24 donuts at roughly 74g each.
+// Dough weighs about 1780g, so 24 donuts at roughly 74g each
+// (24 x 74g = 1776g, matching the dough weight, so the yield is honest).
 // The text is 994 characters: inside the gate's 1-1000 character limit.
 const RECIPE = `PILLOWY 1 KG HIGH-PROTEIN DONUTS (24)
 Flour 1000g high-protein; warm milk 450ml (40C); instant yeast 11g; sugar 120g; salt 18g; eggs 2 large; butter 80g soft; vanilla 2 tsp.
